@@ -1,0 +1,16 @@
+BAKARCIPHER AUTOMATIC PORTFOLIO
+1. Extract ZIP. Open github.com/BakarCipher/BakarCipher (public profile repository).
+2. Upload the projects and .github folders to the repository root, not inside another folder. Hidden .github must be included. If browser upload skips it, create the two files using Add file > Create new file and their full paths from the ZIP.
+3. Keep your existing README.md. If you previously inserted the static Project Portfolio section, remove that old section once to avoid duplicates. The script appends a managed section on first run and only replaces that section thereafter.
+4. Commit to the default branch. Go to Actions > Update Project Portfolio > Run workflow. Enable Actions if prompted. If push permission fails, check Settings > Actions > General and repository branch rules. The workflow requests contents: write; no personal token is needed.
+5. Refresh profile after a successful run. Scheduled daily at 02:17 UTC (07:17 Pakistan time); GitHub may delay or disable inactive scheduled workflows. Run manually for immediate refresh.
+
+TOPICS: Add one explicit category topic per repository for best results:
+portfolio-university-projects
+portfolio-red-team
+portfolio-blue-team
+portfolio-digital-forensics
+portfolio-security-tools
+portfolio-software-development
+portfolio-labs-research
+Existing common topics also work. Explicit portfolio topics take precedence, then known project names, then topic matches in category order. Unmatched projects appear under Uncategorized. Public forks and the profile repository are excluded; archived public original repositories are included. This changes the profile README, not GitHub's native Repositories tab.
