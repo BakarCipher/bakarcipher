@@ -1,10 +1,8 @@
 <div align="center">
 
-# ⚡ MALIK ABUBAKAR ALI
+<img src="./hero.png" alt="BakarCipher Professional Banner" width="100%"/>
 
-### CYBERSECURITY STUDENT • SECURITY TOOL DEVELOPER • OPERATIONS TEAM LEAD
-
-**BAKARCIPHER | Understand the Threat. Engineer the Defense.**
+<h1>Malik Abubakar Ali | BakarCipher</h1>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bakarcipher)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bakarcipher@gmail.com)
