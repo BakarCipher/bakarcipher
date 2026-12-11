@@ -50,7 +50,7 @@ My professional background combines analytical problem-solving, operational lead
 
 <div align="center">
 
-<img src="./id-dashboard.svg?v=2" alt="BakarCipher Identity Dashboard" width="100%"/>
+<img src="./id-dashboard.svg?v=3" alt="BakarCipher Identity Dashboard" width="100%"/>
 
 </div>
 
