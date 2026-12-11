@@ -50,7 +50,7 @@ My professional background combines analytical problem-solving, operational lead
 
 <div align="center">
 
-<img src="./id-dashboard-v2.svg" alt="BakarCipher Identity Dashboard" width="100%"/>
+<img src="./id-dashboard.svg" alt="BakarCipher Identity Dashboard" width="100%"/>
 
 </div>
 
@@ -134,7 +134,7 @@ Practical security assessment training conducted within controlled and authorize
 
 <div align="center">
 
-<img src="./stack.svg?v=2" alt="BakarCipher Technology Stack" width="100%"/>
+<img src="./stack.svg" alt="BakarCipher Technology Stack" width="100%"/>
 
 </div>
 
