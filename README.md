@@ -134,9 +134,7 @@ Practical security assessment training conducted within controlled and authorize
 ## 05 // SECURITY & ENGINEERING STACK
 
 <div align="center">
-
-<img src="./stack.svg" alt="BakarCipher Technology Stack" width="100%"/>
-
+  <img src="./stack.png" alt="BakarCipher Technology Stack" width="100%"/>
 </div>
 
 ### Programming Languages
